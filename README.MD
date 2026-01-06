@@ -1,0 +1,1 @@
+A nifty Python program to convert a CSV file to Ansi in other words french accents
